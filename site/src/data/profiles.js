@@ -207,7 +207,7 @@ function loadProfiles() {
         commit: gi.commit,
         githubUrl,
         downloadUrl: `${CATALOG_BASE}/profiles/${filename}`,
-        importCmd: `llml import ${CATALOG_BASE}/profiles/${filename} --activate`,
+        importCmd: `llml import --activate ${CATALOG_BASE}/profiles/${filename}`,
         rationale: notes,
         args: p.args || [],
         env: (p.env || []).map((e) => ({

@@ -87,8 +87,7 @@ test.describe("Run tab copy", () => {
     await page.goto(PROFILE_URL);
     const copyBtn = page.locator(".ib-panel[data-panel='run'] .ib-copy");
     const copyText = await copyBtn.getAttribute("data-copy");
-    expect(copyText).toContain("llml import");
-    expect(copyText).toContain("--activate");
+    expect(copyText).toContain("llml import --activate https://");
   });
 
   test("Run tab shows prompt dollar sign and command text", async ({ page }) => {
@@ -189,8 +188,7 @@ test.describe("Install+run copy content", () => {
     const copyBtn = page.locator(".ib-os-panel[data-os-panel='mac'] .ib-copy");
     const copyText = await copyBtn.getAttribute("data-copy");
     expect(copyText).toContain("brew install");
-    expect(copyText).toContain("llml import");
-    expect(copyText).toContain("--activate");
+    expect(copyText).toContain("llml import --activate https://");
     // Should contain a newline separating install and import commands
     expect(copyText).toMatch(/\n/);
   });
@@ -203,7 +201,7 @@ test.describe("Install+run copy content", () => {
     const copyBtn = page.locator(".ib-os-panel[data-os-panel='windows'] .ib-copy");
     const copyText = await copyBtn.getAttribute("data-copy");
     expect(copyText).toContain("scoop");
-    expect(copyText).toContain("llml import");
+    expect(copyText).toContain("llml import --activate https://");
     expect(copyText).toMatch(/\n/);
   });
 });
