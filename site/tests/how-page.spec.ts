@@ -47,7 +47,7 @@ test.describe("How It Works page", () => {
     await page.goto("./how");
     const cmdBlock = page.locator(".import-block-cmd");
     await expect(cmdBlock).toBeVisible();
-    await expect(cmdBlock).toContainText("llml import");
+    await expect(cmdBlock).toContainText("llml import --activate https://");
   });
 
   test("ImportBlock uses Qwen3.6-thinking.toml", async ({ page }) => {

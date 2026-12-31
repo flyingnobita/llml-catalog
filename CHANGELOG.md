@@ -1,5 +1,6 @@
 # Changelog
 
+- Jan-01, 2027 - 12:54 AM +0800 - [Import commands: put `--activate` before the URL, because released llml versions ignore options after it and left the imported profile inactive (#7)]
 - Jun-05, 2026 - 04:27 PM +0800 - [Profiles: remove outdated profiles, refine GPT-OSS and Kimi K2.6 profiles]
 - Jun-05, 2026 - 04:08 PM +0800 - [Profiles: simplify primary use-case metadata to general and eval, normalize legacy values]
 - Jun-05, 2026 - 03:30 PM +0800 - [Setup: restore local environment check in worktree setup task]

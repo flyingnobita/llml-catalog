@@ -55,7 +55,7 @@ Before opening a PR, check that:
 
 ```bash
 # Import from the catalog URL
-llml import https://llml.dev/profiles/Qwen3.6-enable-thinking.toml --activate
+llml import --activate https://llml.dev/profiles/Qwen3.6-enable-thinking.toml
 ```
 
 The profile appears under `p` in the llml TUI on next launch.

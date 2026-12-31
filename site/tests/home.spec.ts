@@ -139,7 +139,8 @@ test.describe("Catalog payoff", () => {
     await page.goto(HOME);
     const cmdBlock = page.locator(".home-catalog-payoff .import-block-cmd");
     await expect(cmdBlock).toBeVisible();
-    await expect(cmdBlock).toContainText("llml import");
+    // Released llml versions ignore options placed after the URL.
+    await expect(cmdBlock).toContainText("llml import --activate https://");
   });
 
   test("sample import command uses Qwen3.6-thinking.toml", async ({ page }) => {
